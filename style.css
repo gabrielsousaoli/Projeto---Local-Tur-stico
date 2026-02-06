@@ -41,6 +41,10 @@ h1 {
     margin-bottom: 40px;
 }
 
+main div img {
+     object-fit: cover;
+}
+
 
 #busan {
     margin-bottom: 24px;
@@ -133,8 +137,8 @@ p {
 }
 
 footer {
+    font-family: "alice";
     margin-top: 65px;
-    color: #333333;
     text-align: center;
     margin-bottom: 48px;
 }
