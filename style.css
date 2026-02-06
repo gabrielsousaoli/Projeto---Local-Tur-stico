@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0
+    ;
+}
+:root {
+     font-family: "Open Sans";
+     color: #1E1E1E;
+}
+
+body {
+    background-color: #29292E;
+}
+
+#page {
+box-sizing: border-box;
+background-color: #F5F4F0;   
+margin: 80px auto;
+padding: 88px 80px 48px;
+width: 1280px;
+
+}
+
+main {
+    
+}
+
+#headline {
+
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #E1624F; 
+    
+}
+
+h1 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-top: 8px;
+    margin-bottom: 40px;
+}
+
+
+#busan {
+    margin-bottom: 24px;
+    border-radius: 28px;
+}
+
+#description {
+    text-align: center;
+    font-size: 16px;
+    font-style: italic;
+}
+
+.divider {
+    width: 100%;
+    height: 1px;
+    margin: 36px 0;
+    background-color: #d9d9d9;
+}
+
+#title {
+    margin-top: 64px;
+}
+
+h2 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-top: 2px;
+    margin-bottom: 8px;
+}
+
+#paragraph {
+    font-size: 16px;
+    margin-bottom: 64px;
+}
+
+#yonggungsa{
+    border-radius: 28px;
+}
+h3 {
+    margin-top: 20px;
+    margin-bottom: 4px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+p {
+    font-size: 16px;
+}
+
+#bom{
+    font-weight: bold;
+}
+
+#historia{
+    font-weight: bold;
+    color: #0C51A7;
+}
+
+#beomeo-sa{
+    margin-top: 48px;
+    margin-bottom: 20px;
+    border-radius: 28px;
+}
+
+#yongdusan{
+    margin-top: 48px;
+    margin-bottom: 20px;
+    border-radius: 28px;
+}
+
+#casais{
+    font-weight: bold;
+    color: #591B98;
+}
+
+#familias{
+    font-weight: bold;
+    color: #E5245E;
+}
+
+#orcamento{
+    font-weight: bold;
+    color: #E95E10;
+    margin-bottom: 40px;
+}
+
+#description2 {
+    text-align: center;
+    margin-top: 40px;
+}
+
+footer {
+    margin-top: 65px;
+    color: #333333;
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+footer img {
+    vertical-align: middle;
+    color: #333333;
+}
