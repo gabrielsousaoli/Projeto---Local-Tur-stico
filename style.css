@@ -12,17 +12,13 @@ body {
     background-color: #29292E;
 }
 
-#page {
-box-sizing: border-box;
-background-color: #F5F4F0;   
-margin: 80px auto;
-padding: 88px 80px 48px;
-width: 1280px;
+#page{ 
 
-}
-
-main {
-    
+    box-sizing: border-box;
+    background-color: #F5F4F0;   
+    margin: 80px auto;
+    padding: 88px 80px 48px;
+    width: 1280px;
 }
 
 #headline {
@@ -41,9 +37,6 @@ h1 {
     margin-bottom: 40px;
 }
 
-main div img {
-     object-fit: cover;
-}
 
 
 #busan {
